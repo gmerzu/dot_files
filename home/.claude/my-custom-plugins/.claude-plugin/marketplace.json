@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "my-custom-plugins",
+  "description": "Personal collection of custom Claude Code plugins",
+  "owner": {
+    "name": "Anton Kozhemiachenko",
+    "email": "gmerzu@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "clangd-lsp-custom",
+      "description": "clangd LSP with tuned performance flags (background indexing, disk PCH cache, memory trimming)",
+      "version": "1.0.0",
+      "source": "./plugins/clangd-lsp-custom",
+      "category": "development"
+    },
+    {
+      "name": "gitlab-corporate-native-mcp",
+      "description": "Corporate GitLab MCP server, connected via Claude Code's native HTTP transport (OAuth)",
+      "version": "1.0.0",
+      "source": "./plugins/gitlab-corporate-native-mcp",
+      "category": "development"
+    }
+  ]
+}

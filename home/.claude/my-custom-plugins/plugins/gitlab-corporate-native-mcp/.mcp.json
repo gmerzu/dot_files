@@ -1,0 +1,6 @@
+{
+  "GitLab": {
+    "type": "http",
+    "url": "${GITLAB_CORPORATE_MCP_URL}/api/v4/mcp"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "clangd-lsp-custom",
+  "version": "1.0.0",
+  "description": "clangd LSP with tuned performance flags",
+  "author": {
+    "name": "Anton Kozhemiachenko",
+    "email": "gmerzu@gmail.com"
+  },
+  "lspServers": {
+    "clangd": {
+      "command": "clangd",
+      "args": [
+        "-j=4",
+        "--background-index",
+        "--background-index-priority=low",
+        "--pch-storage=disk",
+        "--limit-results=100",
+        "--malloc-trim"
+      ],
+      "extensionToLanguage": {
+        ".c": "c",
+        ".h": "c",
+        ".cpp": "cpp",
+        ".cc": "cpp",
+        ".cxx": "cpp",
+        ".hpp": "cpp",
+        ".hxx": "cpp",
+        ".C": "cpp",
+        ".H": "cpp"
+      }
+    }
+  }
+}

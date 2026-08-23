@@ -1,0 +1,9 @@
+{
+  "name": "gitlab-corporate-native-mcp",
+  "version": "1.0.0",
+  "description": "Corporate GitLab MCP server, connected via Claude Code's native HTTP transport (OAuth)",
+  "author": {
+    "name": "Anton Kozhemiachenko",
+    "email": "gmerzu@gmail.com"
+  }
+}

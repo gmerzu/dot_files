@@ -1,0 +1,13 @@
+{
+  "name": "My custom theme",
+  "base": "dark",
+  "overrides": {
+    "claude": "#ff7a1a",
+    "diffAdded": "#123314",
+    "diffRemoved": "#331214",
+    "diffAddedDimmed": "#101114",
+    "diffRemovedDimmed": "#101114",
+    "diffAddedWord": "#2ea043",
+    "diffRemovedWord": "#da3633"
+  }
+}
